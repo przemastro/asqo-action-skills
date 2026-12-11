@@ -1,0 +1,11 @@
+{
+  "id": "app-inspector",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "capabilities": [
+    "android-exploration"
+  ],
+  "input": "selected-app",
+  "output": "application-map"
+}
