@@ -1,10 +1,6 @@
 ---
 name: android-scenario-runner
-description: Check approved Szlak QA route scenarios on Android and collect result evidence.
+description: Execute approved Gherkin in the selected native Android app and collect observed evidence.
 ---
 
-# Execute scenarios
-
-Read approved from the workflow in memory. Check approved Szlak QA route scenarios on Android and collect result evidence. Return results or stop with an explicit error. Do not approve or persist data.
-
-The executable entry point is run.js. Require a human-approved scenario and an explicit run on pl.asqo.trails. Stop on an unknown action or a missing target.
+Use the selected app. Compile each approved scenario line, in order, into actions against visible Android accessibility labels or resource IDs. Check Given preconditions. Bind When actions to named controls. Validate Then and subsequent assertions using observed screen content. If a requirement cannot be represented, block the step with a reason. Do not invent evidence or report pass before device execution.
