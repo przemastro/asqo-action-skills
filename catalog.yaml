@@ -2,13 +2,13 @@ catalog_version: 1
 repository: przemastro/asqo-action-skills
 skills:
   - id: app-inspector
-    version: 0.1.0
+    version: 1.1.0
     path: skills/app-inspector/SKILL.md
     description: Explore an application and produce a structured, evidence-linked application map.
-    inputs: [target, environment, mission_scope, optional_qa_knowledge]
-    outputs: [application_map, evidence_links, access_gaps]
-    capabilities: [screen_inspection, browser_dom_or_accessibility, device_accessibility]
-    side_effects: [read, browser_action, device_action]
+    inputs: [selected-app]
+    outputs: [application-map]
+    capabilities: [isolated_js, android-exploration]
+    side_effects: [read, device_action]
   - id: gherkin-to-appium
     version: 0.1.0
     path: skills/gherkin-to-appium/SKILL.md
@@ -26,12 +26,12 @@ skills:
     capabilities: [test_log_read, screen_inspection, optional_code_authoring]
     side_effects: [read, file_write]
   - id: android-scenario-runner
-    version: 1.0.0
+    version: 2.0.0
     path: skills/android-scenario-runner/SKILL.md
-    description: Check approved Szlak QA route scenarios on Android and collect result evidence.
+    description: Check approved scenarios in a selected app on Android and collect result evidence.
     inputs: [approved]
     outputs: [results]
-    capabilities: [isolated_js, device_accessibility]
+    capabilities: [isolated_js, android]
     side_effects: [read, device_action]
 workflows: []
 runtime_actions: []

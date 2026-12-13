@@ -1,6 +1,6 @@
 ---
 name: app-inspector
-description: Explore a web or mobile application and create a structured, evidence-linked application map. Use during initial discovery, after major navigation or UI changes, or when the Orchestrator requests Level 1 diagnostics.
+description: Explore a selected Android application and create a structured, evidence-linked application map. Use during initial discovery, after major navigation or UI changes, or when the Orchestrator requests Level 1 diagnostics.
 ---
 
 # App Inspector
