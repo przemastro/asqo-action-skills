@@ -23,3 +23,10 @@ test('a missing control cannot pass',async()=>{
  const [row]=await run('android-scenario-runner',[scenario],async()=>[],[plan]);
  assert.equal(row.result,'Fail');
 });
+test('extra, missing and empty plans never call the device',async()=>{
+ let calls=0;
+ for(const [input,plans] of [[[scenario],[plan,[]]],[[scenario],[]],[[],[]],[[scenario],null]]){
+  await assert.rejects(run('android-scenario-runner',input,async()=>{calls++},plans),/one plan per scenario/);
+ }
+ assert.equal(calls,0);
+});

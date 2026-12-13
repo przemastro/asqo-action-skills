@@ -1,6 +1,6 @@
 {
   "id": "android-scenario-runner",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "entry": "run.js",
   "input": "approved",
   "output": "results",

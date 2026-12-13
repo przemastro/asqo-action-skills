@@ -1,4 +1,5 @@
 async function run(scenarios,device,plans) {
+ if(!Array.isArray(scenarios)||scenarios.length<1||scenarios.length>30||!Array.isArray(plans)||plans.length!==scenarios.length)throw Error("Expected one plan per scenario.");
  const pause=ms=>device('pause',ms);
  const rows=[];
  for(const [index,scenario] of scenarios.entries()){
