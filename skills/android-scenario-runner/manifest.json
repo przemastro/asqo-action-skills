@@ -1,0 +1,24 @@
+{
+  "id": "android-scenario-runner",
+  "version": "2.0.1",
+  "path": "skills/android-scenario-runner/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check approved scenarios in a selected app on Android and collect result evidence.",
+  "inputs": [
+    "approved"
+  ],
+  "outputs": [
+    "results"
+  ],
+  "capabilities": [
+    "isolated_js",
+    "android"
+  ],
+  "side_effects": [
+    "read",
+    "device_action"
+  ]
+}

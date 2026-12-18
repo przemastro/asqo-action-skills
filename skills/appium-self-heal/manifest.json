@@ -1,0 +1,29 @@
+{
+  "id": "appium-self-heal",
+  "version": "0.1.0",
+  "path": "skills/appium-self-heal/SKILL.md",
+  "domain": "automation",
+  "kind": "action",
+  "maturity": "DRAFT",
+  "mode": "instruction",
+  "description": "Diagnose a broken Appium locator and propose an evidence-backed repair for review.",
+  "inputs": [
+    "failure",
+    "test_source",
+    "current_screen_evidence"
+  ],
+  "outputs": [
+    "failure_classification",
+    "locator_proposal",
+    "confidence"
+  ],
+  "capabilities": [
+    "test_log_read",
+    "screen_inspection",
+    "optional_code_authoring"
+  ],
+  "side_effects": [
+    "read",
+    "file_write"
+  ]
+}

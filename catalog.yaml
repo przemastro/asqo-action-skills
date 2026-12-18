@@ -4,6 +4,10 @@ skills:
   - id: app-inspector
     version: 1.1.0
     path: skills/app-inspector/SKILL.md
+    domain: exploration
+    kind: action
+    maturity: VALIDATED
+    mode: isolated-js-v1
     description: Explore an application and produce a structured, evidence-linked application map.
     inputs: [selected-app]
     outputs: [application-map]
@@ -12,6 +16,10 @@ skills:
   - id: gherkin-to-appium
     version: 0.1.0
     path: skills/gherkin-to-appium/SKILL.md
+    domain: automation
+    kind: action
+    maturity: DRAFT
+    mode: instruction
     description: Convert approved Gherkin scenarios into maintainable Appium automation.
     inputs: [approved_gherkin, appium_project, locator_evidence]
     outputs: [test_implementation, scenario_mapping, assumptions]
@@ -20,6 +28,10 @@ skills:
   - id: appium-self-heal
     version: 0.1.0
     path: skills/appium-self-heal/SKILL.md
+    domain: automation
+    kind: action
+    maturity: DRAFT
+    mode: instruction
     description: Diagnose a broken Appium locator and propose an evidence-backed repair for review.
     inputs: [failure, test_source, current_screen_evidence]
     outputs: [failure_classification, locator_proposal, confidence]
@@ -28,6 +40,10 @@ skills:
   - id: android-scenario-runner
     version: 2.0.1
     path: skills/android-scenario-runner/SKILL.md
+    domain: mobile
+    kind: action
+    maturity: VALIDATED
+    mode: isolated-js-v1
     description: Check approved scenarios in a selected app on Android and collect result evidence.
     inputs: [approved]
     outputs: [results]

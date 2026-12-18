@@ -1,0 +1,28 @@
+{
+  "id": "gherkin-to-appium",
+  "version": "0.1.0",
+  "path": "skills/gherkin-to-appium/SKILL.md",
+  "domain": "automation",
+  "kind": "action",
+  "maturity": "DRAFT",
+  "mode": "instruction",
+  "description": "Convert approved Gherkin scenarios into maintainable Appium automation.",
+  "inputs": [
+    "approved_gherkin",
+    "appium_project",
+    "locator_evidence"
+  ],
+  "outputs": [
+    "test_implementation",
+    "scenario_mapping",
+    "assumptions"
+  ],
+  "capabilities": [
+    "code_authoring",
+    "repository_read"
+  ],
+  "side_effects": [
+    "read",
+    "file_write"
+  ]
+}
