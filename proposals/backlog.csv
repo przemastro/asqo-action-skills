@@ -1,7 +1,6 @@
 id,domain,kind,package,maturity
 screen-discovery,exploration,skill,1,PROPOSED
 form-explorer,exploration,skill,1,PROPOSED
-exploratory-tester,exploration,skill,1,PROPOSED
 random-action-tester,exploration,skill,1,PROPOSED
 user-journey-recorder,exploration,skill,1,PROPOSED
 ios-scenario-runner,mobile,skill,later,PROPOSED

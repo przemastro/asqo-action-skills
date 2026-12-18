@@ -1,0 +1,11 @@
+{
+  "id": "exploratory-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "selected-app",
+  "output": "application-map",
+  "capabilities": [
+    "android-exploration"
+  ]
+}

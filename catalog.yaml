@@ -49,5 +49,17 @@ skills:
     outputs: [results]
     capabilities: [isolated_js, android]
     side_effects: [read, device_action]
+  - id: exploratory-tester
+    version: 1.0.0
+    path: skills/exploratory-tester/SKILL.md
+    domain: exploration
+    kind: action
+    maturity: VALIDATED
+    mode: isolated-js-v1
+    description: Explore untried Android navigation controls within one approved session and capture a reviewable trace.
+    inputs: [selected-app]
+    outputs: [application-map]
+    capabilities: [isolated_js, android-exploration]
+    side_effects: [read, device_action]
 workflows: []
 runtime_actions: []
