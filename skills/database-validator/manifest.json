@@ -1,0 +1,22 @@
+{
+  "id": "database-validator",
+  "version": "1.0.0",
+  "path": "skills/database-validator/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check exported UI and API rows against a database export by stable ID and selected scalar fields. No database connection.",
+  "inputs": [
+    "layer-exports"
+  ],
+  "outputs": [
+    "layer-diff"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "api-error-handling-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "recorded-errors",
+  "output": "error-contract",
+  "capabilities": []
+}

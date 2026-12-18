@@ -1,0 +1,22 @@
+{
+  "id": "browser-navigation-tester",
+  "version": "1.0.0",
+  "path": "skills/browser-navigation-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Replay recorded push, replace, back, forward and reload history events locally against expected path observations.",
+  "inputs": [
+    "browser-history"
+  ],
+  "outputs": [
+    "history-mismatches"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

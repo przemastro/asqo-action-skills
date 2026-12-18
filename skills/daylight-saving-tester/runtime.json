@@ -1,0 +1,9 @@
+{
+  "id": "daylight-saving-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "offset-window",
+  "output": "offset-shift",
+  "capabilities": []
+}

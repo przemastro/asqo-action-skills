@@ -1,0 +1,22 @@
+{
+  "id": "app-lifecycle-tester",
+  "version": "1.0.0",
+  "path": "skills/app-lifecycle-tester/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify paired background and foreground observations with stable persisted state digests. Flag unfinished cycles.",
+  "inputs": [
+    "lifecycle-events"
+  ],
+  "outputs": [
+    "lifecycle-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "graphql-tester",
+  "version": "1.0.0",
+  "path": "skills/graphql-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Validate recorded GraphQL data and errors envelope with expected top-level fields. Identify partial data.",
+  "inputs": [
+    "graphql-result"
+  ],
+  "outputs": [
+    "graphql-review"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

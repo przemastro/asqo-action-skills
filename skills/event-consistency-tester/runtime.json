@@ -1,0 +1,9 @@
+{
+  "id": "event-consistency-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "event-stream",
+  "output": "event-gaps",
+  "capabilities": []
+}

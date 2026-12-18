@@ -1,0 +1,22 @@
+{
+  "id": "startup-time-tester",
+  "version": "1.0.0",
+  "path": "skills/startup-time-tester/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare cold and warm launch measurements with explicit limits in milliseconds.",
+  "inputs": [
+    "launch-measurements"
+  ],
+  "outputs": [
+    "startup-stats"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

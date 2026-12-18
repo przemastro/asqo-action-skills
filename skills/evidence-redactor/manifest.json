@@ -1,0 +1,22 @@
+{
+  "id": "evidence-redactor",
+  "version": "1.0.0",
+  "path": "skills/evidence-redactor/SKILL.md",
+  "domain": "security",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Remove complete lines with recognized sensitive patterns and explicit private strings. Review the draft locally before sharing.",
+  "inputs": [
+    "text-evidence"
+  ],
+  "outputs": [
+    "redacted-draft"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

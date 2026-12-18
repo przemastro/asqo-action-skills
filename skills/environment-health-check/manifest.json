@@ -1,0 +1,22 @@
+{
+  "id": "environment-health-check",
+  "version": "1.0.0",
+  "path": "skills/environment-health-check/SKILL.md",
+  "domain": "ci-cd",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Evaluate recorded mandatory service status and age at an explicit reference timestamp. No external probes.",
+  "inputs": [
+    "service-probes"
+  ],
+  "outputs": [
+    "service-readiness"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

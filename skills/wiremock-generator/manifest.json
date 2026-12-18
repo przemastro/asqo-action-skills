@@ -1,0 +1,22 @@
+{
+  "id": "wiremock-generator",
+  "version": "1.0.0",
+  "path": "skills/wiremock-generator/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Build in-memory WireMock GET mappings for exact local URL paths and supplied synthetic JSON responses.",
+  "inputs": [
+    "mock-responses"
+  ],
+  "outputs": [
+    "wiremock-mappings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "offline-mode-tester",
+  "version": "1.0.0",
+  "path": "skills/offline-mode-tester/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify supplied offline periods against application request records and expected offline UI indicators. Background traffic must be excluded.",
+  "inputs": [
+    "network-trace"
+  ],
+  "outputs": [
+    "offline-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

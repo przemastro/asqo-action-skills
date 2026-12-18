@@ -1,0 +1,9 @@
+{
+  "id": "cpu-usage-monitor",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "cpu-window",
+  "output": "cpu-stats",
+  "capabilities": []
+}

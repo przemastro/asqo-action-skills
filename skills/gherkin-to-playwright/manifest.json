@@ -1,0 +1,22 @@
+{
+  "id": "gherkin-to-playwright",
+  "version": "1.0.0",
+  "path": "skills/gherkin-to-playwright/SKILL.md",
+  "domain": "automation",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Generate an async Playwright function for one approved visible, click, visible scenario on a prepared page. Use data-testid identifiers.",
+  "inputs": [
+    "approved-ui-scenario"
+  ],
+  "outputs": [
+    "playwright-draft"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

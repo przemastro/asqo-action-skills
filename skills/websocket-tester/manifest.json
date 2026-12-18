@@ -1,0 +1,22 @@
+{
+  "id": "websocket-tester",
+  "version": "1.0.0",
+  "path": "skills/websocket-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify open, send, receive and close ordering in captured WebSocket sessions with reconnects.",
+  "inputs": [
+    "socket-events"
+  ],
+  "outputs": [
+    "socket-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

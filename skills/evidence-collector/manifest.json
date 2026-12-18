@@ -1,0 +1,22 @@
+{
+  "id": "evidence-collector",
+  "version": "1.0.0",
+  "path": "skills/evidence-collector/SKILL.md",
+  "domain": "defects",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Collect unique artifact references per run, report missing links and avoid copying artifact bodies.",
+  "inputs": [
+    "evidence-index"
+  ],
+  "outputs": [
+    "evidence-bundle"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

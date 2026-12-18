@@ -1,0 +1,9 @@
+{
+  "id": "device-compatibility-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "platform-results",
+  "output": "platform-diff",
+  "capabilities": []
+}

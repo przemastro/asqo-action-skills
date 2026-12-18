@@ -1,0 +1,22 @@
+{
+  "id": "anr-monitor",
+  "version": "1.0.0",
+  "path": "skills/anr-monitor/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Separate ANR markers from input-dispatch timeout hints in recorded Android logs.",
+  "inputs": [
+    "android-log"
+  ],
+  "outputs": [
+    "anr-signals"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

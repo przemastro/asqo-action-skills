@@ -1,0 +1,22 @@
+{
+  "id": "mock-service-generator",
+  "version": "1.0.0",
+  "path": "skills/mock-service-generator/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Build a deterministic in-memory request lookup table with unique method and path keys. Starts no server.",
+  "inputs": [
+    "mock-responses"
+  ],
+  "outputs": [
+    "mock-table"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

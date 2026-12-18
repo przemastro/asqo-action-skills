@@ -1,0 +1,22 @@
+{
+  "id": "cookie-consent-tester",
+  "version": "1.0.0",
+  "path": "skills/cookie-consent-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check recorded optional cookie writes against explicit category consent and revocation events in trace order.",
+  "inputs": [
+    "consent-events"
+  ],
+  "outputs": [
+    "consent-violations"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

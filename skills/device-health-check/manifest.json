@@ -1,0 +1,22 @@
+{
+  "id": "device-health-check",
+  "version": "1.0.0",
+  "path": "skills/device-health-check/SKILL.md",
+  "domain": "ci-cd",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check reported adapter connection, unlock state, foreground package and expected target without changing the device.",
+  "inputs": [
+    "device-snapshot"
+  ],
+  "outputs": [
+    "device-readiness"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

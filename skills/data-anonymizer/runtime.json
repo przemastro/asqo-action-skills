@@ -1,0 +1,9 @@
+{
+  "id": "data-anonymizer",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "projection-request",
+  "output": "projected-data",
+  "capabilities": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "daylight-saving-tester",
+  "version": "1.0.0",
+  "path": "skills/daylight-saving-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare offsets at two specified instants and report the wall-clock shift. This does not search for every transition.",
+  "inputs": [
+    "offset-window"
+  ],
+  "outputs": [
+    "offset-shift"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

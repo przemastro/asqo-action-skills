@@ -1,0 +1,22 @@
+{
+  "id": "mobile-crash-monitor",
+  "version": "1.0.0",
+  "path": "skills/mobile-crash-monitor/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Identify AndroidRuntime fatal exception and native fatal signal markers in supplied logs. No raw lines returned.",
+  "inputs": [
+    "android-log"
+  ],
+  "outputs": [
+    "crash-lines"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

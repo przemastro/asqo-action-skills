@@ -1,0 +1,22 @@
+{
+  "id": "event-consistency-tester",
+  "version": "1.0.0",
+  "path": "skills/event-consistency-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Detect skipped, duplicate and out-of-order sequence numbers per aggregate in a recorded event stream.",
+  "inputs": [
+    "event-stream"
+  ],
+  "outputs": [
+    "event-gaps"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ai-regression-runner",
+  "version": "1.0.0",
+  "path": "skills/ai-regression-runner/SKILL.md",
+  "domain": "ai-testing",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Execute exact or NFC text assertions on recorded model outputs against approved golden labels. No live model call.",
+  "inputs": [
+    "golden-outputs"
+  ],
+  "outputs": [
+    "golden-results"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

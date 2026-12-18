@@ -1,0 +1,22 @@
+{
+  "id": "network-request-monitor",
+  "version": "1.0.0",
+  "path": "skills/network-request-monitor/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Find failed and slow request references in a normalized capture. Do not retain headers, URLs or response bodies.",
+  "inputs": [
+    "request-samples"
+  ],
+  "outputs": [
+    "request-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

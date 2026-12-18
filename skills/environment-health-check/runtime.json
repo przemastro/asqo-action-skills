@@ -1,0 +1,9 @@
+{
+  "id": "environment-health-check",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "service-probes",
+  "output": "service-readiness",
+  "capabilities": []
+}

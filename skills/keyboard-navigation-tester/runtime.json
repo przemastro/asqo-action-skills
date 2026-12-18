@@ -1,0 +1,9 @@
+{
+  "id": "keyboard-navigation-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "focus-trace",
+  "output": "focus-issues",
+  "capabilities": []
+}

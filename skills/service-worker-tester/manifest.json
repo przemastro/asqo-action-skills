@@ -1,0 +1,22 @@
+{
+  "id": "service-worker-tester",
+  "version": "1.0.0",
+  "path": "skills/service-worker-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify recorded post-activation asset digests against the intended release and list caches still using explicitly obsolete names.",
+  "inputs": [
+    "worker-snapshots"
+  ],
+  "outputs": [
+    "worker-staleness"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

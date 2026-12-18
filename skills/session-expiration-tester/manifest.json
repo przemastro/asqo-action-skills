@@ -1,0 +1,22 @@
+{
+  "id": "session-expiration-tester",
+  "version": "1.0.0",
+  "path": "skills/session-expiration-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check captured access verdicts at and after a known expiration boundary. Times must use the same clock.",
+  "inputs": [
+    "session-probes"
+  ],
+  "outputs": [
+    "expiry-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

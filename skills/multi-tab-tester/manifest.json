@@ -1,0 +1,22 @@
+{
+  "id": "multi-tab-tester",
+  "version": "1.0.0",
+  "path": "skills/multi-tab-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare observed per-tab state revisions after explicit synchronization barriers. Exclude unsynchronized observations.",
+  "inputs": [
+    "tab-events"
+  ],
+  "outputs": [
+    "tab-consistency"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

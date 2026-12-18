@@ -1,0 +1,9 @@
+{
+  "id": "service-worker-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "worker-snapshots",
+  "output": "worker-staleness",
+  "capabilities": []
+}

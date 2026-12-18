@@ -1,0 +1,22 @@
+{
+  "id": "schema-validator",
+  "version": "1.0.0",
+  "path": "skills/schema-validator/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Validate the flat object subset of JSON Schema with required keys, primitive types and additionalProperties. Reject unsupported constraints.",
+  "inputs": [
+    "object-schema"
+  ],
+  "outputs": [
+    "schema-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

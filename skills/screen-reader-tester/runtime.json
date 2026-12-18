@@ -1,0 +1,9 @@
+{
+  "id": "screen-reader-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "accessibility-snapshot",
+  "output": "name-role-issues",
+  "capabilities": []
+}

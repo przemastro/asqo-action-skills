@@ -1,0 +1,22 @@
+{
+  "id": "device-rotation-tester",
+  "version": "1.0.0",
+  "path": "skills/device-rotation-tester/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare required scalar view state before and after a recorded orientation change. Return keys only.",
+  "inputs": [
+    "rotation-snapshots"
+  ],
+  "outputs": [
+    "rotation-state"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

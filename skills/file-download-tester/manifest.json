@@ -1,0 +1,22 @@
+{
+  "id": "file-download-tester",
+  "version": "1.0.0",
+  "path": "skills/file-download-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check observed file name, byte length, MIME type and SHA-256 metadata against an explicit expected record. No file reads.",
+  "inputs": [
+    "download-metadata"
+  ],
+  "outputs": [
+    "download-mismatch"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

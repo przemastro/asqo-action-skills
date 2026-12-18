@@ -1,0 +1,22 @@
+{
+  "id": "file-upload-tester",
+  "version": "1.0.0",
+  "path": "skills/file-upload-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Evaluate recorded upload outcomes against a supplied MIME allowlist and inclusive byte limit. Does not transmit files.",
+  "inputs": [
+    "upload-results"
+  ],
+  "outputs": [
+    "upload-mismatch"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

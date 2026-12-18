@@ -1,0 +1,22 @@
+{
+  "id": "pagination-tester",
+  "version": "1.0.0",
+  "path": "skills/pagination-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check recorded sequential pages for repeated string IDs, page numbering and expected unique totals.",
+  "inputs": [
+    "recorded-pages"
+  ],
+  "outputs": [
+    "page-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

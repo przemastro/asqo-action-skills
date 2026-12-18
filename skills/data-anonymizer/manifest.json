@@ -1,0 +1,22 @@
+{
+  "id": "data-anonymizer",
+  "version": "1.0.0",
+  "path": "skills/data-anonymizer/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Remove all fields except explicitly reviewed scalar columns. Projection alone cannot guarantee anonymity.",
+  "inputs": [
+    "projection-request"
+  ],
+  "outputs": [
+    "projected-data"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

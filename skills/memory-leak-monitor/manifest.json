@@ -1,0 +1,22 @@
+{
+  "id": "memory-leak-monitor",
+  "version": "1.0.0",
+  "path": "skills/memory-leak-monitor/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compute least-squares memory growth per cycle on comparable post-cleanup samples. Growth alone does not establish a leak.",
+  "inputs": [
+    "memory-series"
+  ],
+  "outputs": [
+    "growth-signal"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

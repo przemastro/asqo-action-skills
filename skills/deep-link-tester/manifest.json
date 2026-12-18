@@ -1,0 +1,22 @@
+{
+  "id": "deep-link-tester",
+  "version": "1.0.0",
+  "path": "skills/deep-link-tester/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify observed package and destination for supplied deep-link outcomes without opening any URL.",
+  "inputs": [
+    "link-results"
+  ],
+  "outputs": [
+    "route-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "data-reconciliation",
+  "version": "1.0.0",
+  "path": "skills/data-reconciliation/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Reconcile two exported datasets by unique string IDs and selected scalar columns. Values are omitted.",
+  "inputs": [
+    "record-pair"
+  ],
+  "outputs": [
+    "reconciliation"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

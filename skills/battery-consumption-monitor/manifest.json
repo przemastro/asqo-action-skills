@@ -1,0 +1,22 @@
+{
+  "id": "battery-consumption-monitor",
+  "version": "1.0.0",
+  "path": "skills/battery-consumption-monitor/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Estimate percentage points per hour from recorded unplugged samples. Reject charging intervals.",
+  "inputs": [
+    "battery-trace"
+  ],
+  "outputs": [
+    "battery-drain"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

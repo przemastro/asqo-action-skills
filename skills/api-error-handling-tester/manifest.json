@@ -1,0 +1,22 @@
+{
+  "id": "api-error-handling-tester",
+  "version": "1.0.0",
+  "path": "skills/api-error-handling-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check captured error status, application code and nonempty message fields against explicit expectations.",
+  "inputs": [
+    "recorded-errors"
+  ],
+  "outputs": [
+    "error-contract"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

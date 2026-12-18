@@ -1,0 +1,22 @@
+{
+  "id": "sorting-filtering-tester",
+  "version": "1.0.0",
+  "path": "skills/sorting-filtering-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check numeric ordering and exact field filters on supplied result rows.",
+  "inputs": [
+    "query-snapshot"
+  ],
+  "outputs": [
+    "query-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

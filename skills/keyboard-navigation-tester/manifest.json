@@ -1,0 +1,22 @@
+{
+  "id": "keyboard-navigation-tester",
+  "version": "1.0.0",
+  "path": "skills/keyboard-navigation-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare a recorded focus sequence with the intended tab order. Report missing controls and first divergence.",
+  "inputs": [
+    "focus-trace"
+  ],
+  "outputs": [
+    "focus-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "idempotency-tester",
+  "version": "1.0.0",
+  "path": "skills/idempotency-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare recorded effect identifiers and resulting state digests across retries of the same request.",
+  "inputs": [
+    "retry-evidence"
+  ],
+  "outputs": [
+    "retry-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

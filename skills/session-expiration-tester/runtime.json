@@ -1,0 +1,9 @@
+{
+  "id": "session-expiration-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "session-probes",
+  "output": "expiry-issues",
+  "capabilities": []
+}

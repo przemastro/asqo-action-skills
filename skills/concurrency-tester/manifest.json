@@ -1,0 +1,22 @@
+{
+  "id": "concurrency-tester",
+  "version": "1.0.0",
+  "path": "skills/concurrency-tester/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Calculate observed peak concurrent operations using half-open start and end intervals.",
+  "inputs": [
+    "operation-intervals"
+  ],
+  "outputs": [
+    "concurrent-operations"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

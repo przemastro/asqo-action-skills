@@ -1,0 +1,22 @@
+{
+  "id": "response-time-monitor",
+  "version": "1.0.0",
+  "path": "skills/response-time-monitor/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Summarize supplied millisecond samples and count threshold violations using nearest-rank percentiles.",
+  "inputs": [
+    "latency-window"
+  ],
+  "outputs": [
+    "latency-stats"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

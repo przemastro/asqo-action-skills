@@ -1,0 +1,1434 @@
+{
+  "synthetic-data-generator": {
+    "input": "synthetic-request",
+    "output": "generated-rows",
+    "sample": {
+      "count": 2,
+      "start": 4
+    },
+    "expected": {
+      "rows.1.id": 5
+    },
+    "invalid": {
+      "count": 501
+    }
+  },
+  "data-integrity-tester": {
+    "input": "relation-snapshot",
+    "output": "integrity-results",
+    "sample": {
+      "parentIds": [
+        "p1"
+      ],
+      "children": [
+        {
+          "parentId": "p2"
+        }
+      ]
+    },
+    "expected": {
+      "orphans.0": 1
+    },
+    "invalid": {
+      "parentIds": [
+        "p",
+        "p"
+      ],
+      "children": [
+        {}
+      ]
+    }
+  },
+  "data-reconciliation": {
+    "input": "record-pair",
+    "output": "reconciliation",
+    "sample": {
+      "source": [
+        {
+          "id": "1",
+          "n": 5
+        }
+      ],
+      "target": [
+        {
+          "id": "1",
+          "n": 7
+        }
+      ],
+      "columns": [
+        "n"
+      ]
+    },
+    "expected": {
+      "changed.0.key": "n"
+    },
+    "invalid": {
+      "source": [
+        {
+          "id": "1",
+          "n": 5
+        }
+      ],
+      "target": [
+        {
+          "id": "1",
+          "n": 7
+        },
+        {
+          "id": "1",
+          "n": 7
+        }
+      ],
+      "columns": [
+        "n"
+      ]
+    }
+  },
+  "data-migration-tester": {
+    "input": "migration-snapshots",
+    "output": "migration-results",
+    "sample": {
+      "source": [
+        {
+          "id": "1",
+          "n": 5
+        }
+      ],
+      "target": [
+        {
+          "id": "1",
+          "qty": 5
+        }
+      ],
+      "mapping": {
+        "n": "qty"
+      }
+    },
+    "expected": {
+      "changed.length": 0
+    },
+    "invalid": {
+      "mapping": {}
+    }
+  },
+  "data-anonymizer": {
+    "input": "projection-request",
+    "output": "projected-data",
+    "sample": {
+      "keep": [
+        "region"
+      ],
+      "rows": [
+        {
+          "name": "QA",
+          "region": "west"
+        }
+      ]
+    },
+    "expected": {
+      "rows.0": {
+        "region": "west"
+      }
+    },
+    "invalid": {
+      "keep": [
+        "a"
+      ],
+      "rows": [
+        {
+          "a": {}
+        }
+      ]
+    }
+  },
+  "contract-tester": {
+    "input": "recorded-exchanges",
+    "output": "contract-results",
+    "sample": {
+      "exchanges": [
+        {
+          "expectedStatus": 200,
+          "status": 200,
+          "body": {
+            "id": 5
+          },
+          "expected": {
+            "id": 6
+          }
+        }
+      ]
+    },
+    "expected": {
+      "results.0.mismatches.0": "id"
+    },
+    "invalid": {
+      "exchanges": [
+        {}
+      ]
+    }
+  },
+  "pagination-tester": {
+    "input": "recorded-pages",
+    "output": "page-findings",
+    "sample": {
+      "pages": [
+        {
+          "number": 1,
+          "ids": [
+            "a"
+          ]
+        },
+        {
+          "number": 2,
+          "ids": [
+            "a",
+            "b"
+          ]
+        }
+      ],
+      "total": 3
+    },
+    "expected": {
+      "duplicates.0": "a",
+      "shortfall": 1
+    },
+    "invalid": {
+      "total": -1
+    }
+  },
+  "sorting-filtering-tester": {
+    "input": "query-snapshot",
+    "output": "query-findings",
+    "sample": {
+      "rows": [
+        {
+          "n": 2
+        },
+        {
+          "n": 1
+        }
+      ],
+      "sort": "n",
+      "direction": "asc",
+      "filter": {
+        "n": 2
+      }
+    },
+    "expected": {
+      "misordered.0": 2,
+      "outsideFilter.0": 2
+    },
+    "invalid": {
+      "rows": [
+        {}
+      ]
+    }
+  },
+  "idempotency-tester": {
+    "input": "retry-evidence",
+    "output": "retry-findings",
+    "sample": {
+      "attempts": [
+        {
+          "request": "a",
+          "effect": "1",
+          "digest": "x"
+        },
+        {
+          "request": "a",
+          "effect": "2",
+          "digest": "x"
+        }
+      ]
+    },
+    "expected": {
+      "stable": false
+    },
+    "invalid": {
+      "attempts": [
+        {}
+      ]
+    }
+  },
+  "wiremock-generator": {
+    "input": "mock-responses",
+    "output": "wiremock-mappings",
+    "sample": {
+      "responses": [
+        {
+          "path": "/cart",
+          "status": 200,
+          "body": {
+            "count": 0
+          }
+        }
+      ]
+    },
+    "expected": {
+      "mappings.0.request.urlPath": "/cart"
+    },
+    "invalid": {
+      "responses": [
+        {
+          "path": "bad",
+          "status": 200,
+          "body": {}
+        }
+      ]
+    }
+  },
+  "evidence-redactor": {
+    "input": "text-evidence",
+    "output": "redacted-draft",
+    "sample": {
+      "text": "OK\nqa@example.invalid",
+      "privateStrings": [
+        "QA-123"
+      ]
+    },
+    "expected": {
+      "draft": "OK\n[redacted]"
+    },
+    "invalid": {
+      "text": "ok",
+      "privateStrings": []
+    }
+  },
+  "event-consistency-tester": {
+    "input": "event-stream",
+    "output": "event-gaps",
+    "sample": {
+      "events": [
+        {
+          "id": "a",
+          "seq": 1,
+          "type": "created"
+        },
+        {
+          "id": "a",
+          "seq": 3,
+          "type": "done"
+        }
+      ]
+    },
+    "expected": {
+      "issues.0.reason": "gap"
+    },
+    "invalid": {
+      "events": [
+        {}
+      ]
+    }
+  },
+  "schema-validator": {
+    "input": "object-schema",
+    "output": "schema-findings",
+    "sample": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "n": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "n"
+        ]
+      },
+      "value": {
+        "n": "x"
+      }
+    },
+    "expected": {
+      "errors.0.key": "n"
+    },
+    "invalid": {
+      "schema": {
+        "type": "object",
+        "properties": {},
+        "oneOf": []
+      },
+      "value": {}
+    }
+  },
+  "api-error-handling-tester": {
+    "input": "recorded-errors",
+    "output": "error-contract",
+    "sample": {
+      "errors": [
+        {
+          "expectedStatus": 400,
+          "expectedCode": "bad",
+          "status": 500,
+          "body": {
+            "code": "bad",
+            "message": "bad input"
+          }
+        }
+      ]
+    },
+    "expected": {
+      "violations.0.fields.0": "status"
+    },
+    "invalid": {
+      "errors": [
+        {}
+      ]
+    }
+  },
+  "graphql-tester": {
+    "input": "graphql-result",
+    "output": "graphql-review",
+    "sample": {
+      "fields": [
+        "user"
+      ],
+      "response": {
+        "data": {
+          "user": null
+        },
+        "errors": [
+          {
+            "message": "missing"
+          }
+        ]
+      }
+    },
+    "expected": {
+      "partial": true,
+      "errorCount": 1
+    },
+    "invalid": {
+      "fields": [
+        "a"
+      ],
+      "response": {}
+    }
+  },
+  "websocket-tester": {
+    "input": "socket-events",
+    "output": "socket-issues",
+    "sample": {
+      "events": [
+        "open",
+        "close",
+        "send"
+      ]
+    },
+    "expected": {
+      "invalid.0": 3
+    },
+    "invalid": {
+      "events": []
+    }
+  },
+  "crud-tester": {
+    "input": "crud-trace",
+    "output": "crud-findings",
+    "sample": {
+      "operations": [
+        {
+          "op": "create",
+          "version": "1"
+        },
+        {
+          "op": "read",
+          "version": "2"
+        }
+      ]
+    },
+    "expected": {
+      "issues.0": 2
+    },
+    "invalid": {
+      "operations": [
+        {
+          "op": "other"
+        }
+      ]
+    }
+  },
+  "mock-service-generator": {
+    "input": "mock-responses",
+    "output": "mock-table",
+    "sample": {
+      "responses": [
+        {
+          "method": "GET",
+          "path": "/demo",
+          "status": 200,
+          "body": {}
+        }
+      ]
+    },
+    "expected": {
+      "routes.GET /demo.status": 200
+    },
+    "invalid": {
+      "responses": []
+    }
+  },
+  "broken-link-checker": {
+    "input": "link-observations",
+    "output": "link-summary",
+    "sample": {
+      "links": [
+        {
+          "id": "docs",
+          "status": 404
+        },
+        {
+          "id": "faq",
+          "status": 302
+        }
+      ]
+    },
+    "expected": {
+      "broken.0": "docs"
+    },
+    "invalid": {
+      "links": [
+        {}
+      ]
+    }
+  },
+  "browser-console-monitor": {
+    "input": "console-events",
+    "output": "console-locations",
+    "sample": {
+      "entries": [
+        {
+          "level": "error"
+        },
+        {
+          "level": "warn"
+        }
+      ]
+    },
+    "expected": {
+      "errors.0": 1
+    },
+    "invalid": {
+      "entries": [
+        {}
+      ]
+    }
+  },
+  "network-request-monitor": {
+    "input": "request-samples",
+    "output": "request-issues",
+    "sample": {
+      "requests": [
+        {
+          "id": "a",
+          "ms": 400,
+          "status": 500
+        }
+      ],
+      "limitMs": 300
+    },
+    "expected": {
+      "slow.0": "a",
+      "failed.0": "a"
+    },
+    "invalid": {
+      "requests": []
+    }
+  },
+  "responsive-layout-tester": {
+    "input": "viewport-results",
+    "output": "responsive-summary",
+    "sample": {
+      "required": [
+        "nav"
+      ],
+      "views": [
+        {
+          "width": 320,
+          "scrollWidth": 360,
+          "visible": []
+        }
+      ]
+    },
+    "expected": {
+      "views.0.overflow": 40
+    },
+    "invalid": {
+      "views": []
+    }
+  },
+  "device-compatibility-tester": {
+    "input": "platform-results",
+    "output": "platform-diff",
+    "sample": {
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "tests": [
+        {
+          "id": "T",
+          "results": {
+            "android": "Pass",
+            "ios": "Fail"
+          }
+        }
+      ]
+    },
+    "expected": {
+      "divergent.0": "T"
+    },
+    "invalid": {
+      "platforms": [
+        "one"
+      ]
+    }
+  },
+  "cross-browser-tester": {
+    "input": "browser-results",
+    "output": "browser-diff",
+    "sample": {
+      "platforms": [
+        "chromium",
+        "webkit"
+      ],
+      "tests": [
+        {
+          "id": "B",
+          "results": {
+            "chromium": "Fail",
+            "webkit": "Fail"
+          }
+        }
+      ]
+    },
+    "expected": {
+      "commonFailures.0": "B"
+    },
+    "invalid": {
+      "tests": []
+    }
+  },
+  "response-time-monitor": {
+    "input": "latency-window",
+    "output": "latency-stats",
+    "sample": {
+      "samples": [
+        2,
+        6,
+        9,
+        10
+      ],
+      "limit": 8
+    },
+    "expected": {
+      "p95": 10,
+      "over": 2
+    },
+    "invalid": {
+      "samples": []
+    }
+  },
+  "cpu-usage-monitor": {
+    "input": "cpu-window",
+    "output": "cpu-stats",
+    "sample": {
+      "samples": [
+        2,
+        6,
+        9,
+        10
+      ],
+      "limit": 8
+    },
+    "expected": {
+      "longest": 2
+    },
+    "invalid": {
+      "samples": [
+        101
+      ],
+      "limit": 90
+    }
+  },
+  "memory-leak-monitor": {
+    "input": "memory-series",
+    "output": "growth-signal",
+    "sample": {
+      "samples": [
+        10,
+        12,
+        14
+      ],
+      "limit": 1
+    },
+    "expected": {
+      "slope": 2,
+      "review": true
+    },
+    "invalid": {
+      "samples": [
+        1,
+        2
+      ]
+    }
+  },
+  "battery-consumption-monitor": {
+    "input": "battery-trace",
+    "output": "battery-drain",
+    "sample": {
+      "readings": [
+        {
+          "minute": 0,
+          "percent": 90
+        },
+        {
+          "minute": 30,
+          "percent": 85
+        }
+      ]
+    },
+    "expected": {
+      "pointsPerHour": 10
+    },
+    "invalid": {
+      "readings": []
+    }
+  },
+  "startup-time-tester": {
+    "input": "launch-measurements",
+    "output": "startup-stats",
+    "sample": {
+      "launches": [
+        {
+          "kind": "cold",
+          "ms": 300
+        }
+      ],
+      "limits": {
+        "cold": 250
+      }
+    },
+    "expected": {
+      "summary.0.over": 1
+    },
+    "invalid": {
+      "launches": []
+    }
+  },
+  "recovery-tester": {
+    "input": "recovery-events",
+    "output": "recovery-times",
+    "sample": {
+      "events": [
+        {
+          "ms": 10,
+          "status": "down"
+        },
+        {
+          "ms": 25,
+          "status": "ready"
+        }
+      ]
+    },
+    "expected": {
+      "intervals.0": 15
+    },
+    "invalid": {
+      "events": [
+        {}
+      ]
+    }
+  },
+  "concurrency-tester": {
+    "input": "operation-intervals",
+    "output": "concurrent-operations",
+    "sample": {
+      "operations": [
+        {
+          "start": 0,
+          "end": 3
+        },
+        {
+          "start": 1,
+          "end": 4
+        }
+      ]
+    },
+    "expected": {
+      "peak": 2
+    },
+    "invalid": {
+      "operations": [
+        {
+          "start": 1,
+          "end": 0
+        }
+      ]
+    }
+  },
+  "locale-tester": {
+    "input": "locale-expectations",
+    "output": "format-differences",
+    "sample": {
+      "examples": [
+        {
+          "locale": "en-US",
+          "value": 1234,
+          "expected": "1234"
+        }
+      ]
+    },
+    "expected": {
+      "mismatches.0.actual": "1,234"
+    },
+    "invalid": {
+      "examples": [
+        {}
+      ]
+    }
+  },
+  "timezone-tester": {
+    "input": "zone-cases",
+    "output": "zone-verdicts",
+    "sample": {
+      "cases": [
+        {
+          "instant": "2025-01-01T00:00:00Z",
+          "zone": "Europe/Warsaw",
+          "expected": "2025-01-01T01:00:00"
+        }
+      ]
+    },
+    "expected": {
+      "checks.0.matches": true
+    },
+    "invalid": {
+      "cases": [
+        {}
+      ]
+    }
+  },
+  "daylight-saving-tester": {
+    "input": "offset-window",
+    "output": "offset-shift",
+    "sample": {
+      "before": "2025-03-30T00:59:59Z",
+      "after": "2025-03-30T01:00:00Z",
+      "zone": "Europe/Warsaw"
+    },
+    "expected": {
+      "shiftMinutes": 60
+    },
+    "invalid": {
+      "zone": "UTC"
+    }
+  },
+  "unicode-tester": {
+    "input": "string-pairs",
+    "output": "unicode-diff",
+    "sample": {
+      "pairs": [
+        {
+          "expected": "é",
+          "actual": "é"
+        }
+      ]
+    },
+    "expected": {
+      "checks.0.exact": false,
+      "checks.0.canonical": true
+    },
+    "invalid": {
+      "pairs": [
+        {}
+      ]
+    }
+  },
+  "keyboard-navigation-tester": {
+    "input": "focus-trace",
+    "output": "focus-issues",
+    "sample": {
+      "expected": [
+        "first",
+        "last"
+      ],
+      "actual": [
+        "first",
+        "first"
+      ]
+    },
+    "expected": {
+      "firstDifference": 1,
+      "missing.0": "last"
+    },
+    "invalid": {
+      "expected": []
+    }
+  },
+  "screen-reader-tester": {
+    "input": "accessibility-snapshot",
+    "output": "name-role-issues",
+    "sample": {
+      "controls": [
+        {
+          "id": "a",
+          "expectedRole": "button",
+          "role": "button",
+          "name": ""
+        }
+      ]
+    },
+    "expected": {
+      "missingName.0": "a"
+    },
+    "invalid": {
+      "controls": []
+    }
+  },
+  "font-scaling-tester": {
+    "input": "scale-captures",
+    "output": "scale-issues",
+    "sample": {
+      "captures": [
+        {
+          "scale": 1,
+          "text": 20,
+          "container": 30
+        },
+        {
+          "scale": 2,
+          "text": 40,
+          "container": 30
+        }
+      ]
+    },
+    "expected": {
+      "clipped.0": 2
+    },
+    "invalid": {
+      "captures": [
+        {
+          "scale": 1
+        }
+      ]
+    }
+  },
+  "session-expiration-tester": {
+    "input": "session-probes",
+    "output": "expiry-issues",
+    "sample": {
+      "expires": 100,
+      "probes": [
+        {
+          "at": 100,
+          "allowed": true
+        }
+      ]
+    },
+    "expected": {
+      "lateAccess.0": 100
+    },
+    "invalid": {
+      "expires": -1
+    }
+  },
+  "cookie-consent-tester": {
+    "input": "consent-events",
+    "output": "consent-violations",
+    "sample": {
+      "events": [
+        {
+          "op": "write",
+          "category": "stats"
+        }
+      ]
+    },
+    "expected": {
+      "violations.0": 1
+    },
+    "invalid": {
+      "events": [
+        {}
+      ]
+    }
+  },
+  "browser-navigation-tester": {
+    "input": "browser-history",
+    "output": "history-mismatches",
+    "sample": {
+      "start": "/a",
+      "events": [
+        {
+          "op": "push",
+          "path": "/b",
+          "observed": "/b"
+        },
+        {
+          "op": "back",
+          "observed": "/b"
+        }
+      ]
+    },
+    "expected": {
+      "issues.0.step": 2
+    },
+    "invalid": {
+      "events": []
+    }
+  },
+  "mobile-crash-monitor": {
+    "input": "android-log",
+    "output": "crash-lines",
+    "sample": {
+      "text": "AndroidRuntime: FATAL EXCEPTION: main"
+    },
+    "expected": {
+      "markers.0.line": 1
+    },
+    "invalid": {
+      "text": ""
+    }
+  },
+  "anr-monitor": {
+    "input": "android-log",
+    "output": "anr-signals",
+    "sample": {
+      "text": "ANR in com.demo"
+    },
+    "expected": {
+      "anr.0": 1
+    },
+    "invalid": {
+      "text": null
+    }
+  },
+  "device-health-check": {
+    "input": "device-snapshot",
+    "output": "device-readiness",
+    "sample": {
+      "expected": "demo",
+      "foreground": "other",
+      "connected": true,
+      "unlocked": true
+    },
+    "expected": {
+      "blockers.0": "target"
+    },
+    "invalid": {
+      "expected": ""
+    }
+  },
+  "environment-health-check": {
+    "input": "service-probes",
+    "output": "service-readiness",
+    "sample": {
+      "now": 100,
+      "maxAge": 20,
+      "required": [
+        "api"
+      ],
+      "probes": [
+        {
+          "id": "api",
+          "at": 10,
+          "ok": true
+        }
+      ]
+    },
+    "expected": {
+      "stale.0": "api",
+      "ready": false
+    },
+    "invalid": {
+      "required": []
+    }
+  },
+  "ai-regression-runner": {
+    "input": "golden-outputs",
+    "output": "golden-results",
+    "sample": {
+      "cases": [
+        {
+          "id": "x",
+          "expected": "A",
+          "actual": "B"
+        }
+      ]
+    },
+    "expected": {
+      "failed.0": "x"
+    },
+    "invalid": {
+      "cases": [
+        {}
+      ]
+    }
+  },
+  "evidence-collector": {
+    "input": "evidence-index",
+    "output": "evidence-bundle",
+    "sample": {
+      "runId": "R",
+      "steps": [
+        {
+          "id": "a",
+          "refs": [
+            "img1",
+            "img1"
+          ]
+        },
+        {
+          "id": "b",
+          "refs": []
+        }
+      ]
+    },
+    "expected": {
+      "refs.length": 1,
+      "missing.0": "b"
+    },
+    "invalid": {
+      "steps": []
+    }
+  },
+  "gherkin-to-playwright": {
+    "input": "approved-ui-scenario",
+    "output": "playwright-draft",
+    "sample": {
+      "approved": true,
+      "scenario": "Scenario: Cart\nGiven visible open\nWhen click open\nThen visible result"
+    },
+    "expected": {
+      "ids.2": "result",
+      "framework": "playwright"
+    },
+    "invalid": {
+      "approved": false,
+      "scenario": "Scenario: Cart\nGiven visible open\nWhen click open\nThen visible result"
+    }
+  },
+  "gherkin-to-cypress": {
+    "input": "approved-ui-scenario",
+    "output": "cypress-draft",
+    "sample": {
+      "approved": true,
+      "scenario": "Scenario: Cart\nGiven visible open\nWhen click open\nThen visible result"
+    },
+    "expected": {
+      "ids.1": "open",
+      "framework": "cypress"
+    },
+    "invalid": {
+      "approved": true,
+      "scenario": "Scenario: Cart\nGiven visible open\nWhen click open\nThen visible result\nAnd extra"
+    }
+  },
+  "page-object-generator": {
+    "input": "ui-controls",
+    "output": "playwright-page",
+    "sample": {
+      "controls": [
+        {
+          "name": "cart",
+          "id": "open"
+        }
+      ]
+    },
+    "expected": {
+      "framework": "playwright",
+      "count": 1
+    },
+    "invalid": {
+      "controls": [
+        {
+          "name": "bad",
+          "id": "!"
+        }
+      ]
+    }
+  },
+  "screen-object-generator": {
+    "input": "ui-controls",
+    "output": "mobile-screen",
+    "sample": {
+      "controls": [
+        {
+          "name": "cart",
+          "id": "open"
+        }
+      ]
+    },
+    "expected": {
+      "framework": "webdriverio",
+      "count": 1
+    },
+    "invalid": {
+      "controls": [
+        {
+          "name": "x",
+          "id": "a"
+        },
+        {
+          "name": "x",
+          "id": "b"
+        }
+      ]
+    }
+  },
+  "etl-validator": {
+    "input": "export-pair",
+    "output": "etl-differences",
+    "sample": {
+      "source": [
+        {
+          "id": "a",
+          "n": " cart "
+        }
+      ],
+      "target": [
+        {
+          "id": "a",
+          "n": "cart"
+        }
+      ],
+      "rules": {
+        "n": "trim"
+      }
+    },
+    "expected": {
+      "changed.length": 0
+    },
+    "invalid": {
+      "rules": {}
+    }
+  },
+  "database-validator": {
+    "input": "layer-exports",
+    "output": "layer-diff",
+    "sample": {
+      "database": [
+        {
+          "id": "1",
+          "n": 5
+        }
+      ],
+      "ui": [
+        {
+          "id": "1",
+          "n": 5
+        }
+      ],
+      "api": [
+        {
+          "id": "1",
+          "n": 7
+        }
+      ],
+      "columns": [
+        "n"
+      ]
+    },
+    "expected": {
+      "api.changed.0.key": "n",
+      "ui.changed.length": 0
+    },
+    "invalid": {
+      "columns": []
+    }
+  },
+  "file-download-tester": {
+    "input": "download-metadata",
+    "output": "download-mismatch",
+    "sample": {
+      "expected": {
+        "name": "a.txt",
+        "size": 1,
+        "type": "text/plain",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "actual": {
+        "name": "a.txt",
+        "size": 0,
+        "type": "text/plain",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      }
+    },
+    "expected": {
+      "mismatches.0": "size"
+    },
+    "invalid": {
+      "expected": {}
+    }
+  },
+  "file-upload-tester": {
+    "input": "upload-results",
+    "output": "upload-mismatch",
+    "sample": {
+      "types": [
+        "text/plain"
+      ],
+      "maxBytes": 10,
+      "uploads": [
+        {
+          "type": "text/plain",
+          "bytes": 11,
+          "accepted": true
+        }
+      ]
+    },
+    "expected": {
+      "mismatches.0": 1
+    },
+    "invalid": {
+      "types": []
+    }
+  },
+  "multi-tab-tester": {
+    "input": "tab-events",
+    "output": "tab-consistency",
+    "sample": {
+      "events": [
+        {
+          "op": "barrier",
+          "revision": 2
+        },
+        {
+          "op": "read",
+          "tab": "b",
+          "revision": 1
+        }
+      ]
+    },
+    "expected": {
+      "stale.0.tab": "b"
+    },
+    "invalid": {
+      "events": [
+        {}
+      ]
+    }
+  },
+  "service-worker-tester": {
+    "input": "worker-snapshots",
+    "output": "worker-staleness",
+    "sample": {
+      "expected": {
+        "app": "v2"
+      },
+      "actual": {
+        "app": "v1"
+      },
+      "obsolete": [
+        "old"
+      ],
+      "caches": [
+        "old"
+      ]
+    },
+    "expected": {
+      "stale.0": "app",
+      "obsolete.0": "old"
+    },
+    "invalid": {
+      "expected": {}
+    }
+  },
+  "offline-mode-tester": {
+    "input": "network-trace",
+    "output": "offline-issues",
+    "sample": {
+      "events": [
+        {
+          "type": "offline"
+        },
+        {
+          "type": "request"
+        },
+        {
+          "type": "online"
+        }
+      ]
+    },
+    "expected": {
+      "unexpectedRequests.0": 2,
+      "missingIndicator": 1
+    },
+    "invalid": {
+      "events": [
+        {
+          "type": "online"
+        }
+      ]
+    }
+  },
+  "device-rotation-tester": {
+    "input": "rotation-snapshots",
+    "output": "rotation-state",
+    "sample": {
+      "from": "portrait",
+      "to": "landscape",
+      "before": {
+        "query": "a"
+      },
+      "after": {
+        "query": ""
+      },
+      "preserve": [
+        "query"
+      ]
+    },
+    "expected": {
+      "lost.0": "query"
+    },
+    "invalid": {
+      "from": "portrait",
+      "to": "portrait"
+    }
+  },
+  "app-lifecycle-tester": {
+    "input": "lifecycle-events",
+    "output": "lifecycle-findings",
+    "sample": {
+      "events": [
+        {
+          "op": "background",
+          "digest": "a"
+        },
+        {
+          "op": "resume",
+          "digest": "b"
+        }
+      ]
+    },
+    "expected": {
+      "lost.0": 1
+    },
+    "invalid": {
+      "events": [
+        {}
+      ]
+    }
+  },
+  "deep-link-tester": {
+    "input": "link-results",
+    "output": "route-findings",
+    "sample": {
+      "packageName": "demo",
+      "links": [
+        {
+          "id": "one",
+          "expected": "cart",
+          "actual": "home",
+          "packageName": "demo"
+        }
+      ]
+    },
+    "expected": {
+      "wrongRoute.0": "one"
+    },
+    "invalid": {
+      "links": []
+    }
+  }
+}

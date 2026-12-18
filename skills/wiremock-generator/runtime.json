@@ -1,0 +1,9 @@
+{
+  "id": "wiremock-generator",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "mock-responses",
+  "output": "wiremock-mappings",
+  "capabilities": []
+}

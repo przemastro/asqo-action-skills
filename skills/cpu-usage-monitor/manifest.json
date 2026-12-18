@@ -1,0 +1,22 @@
+{
+  "id": "cpu-usage-monitor",
+  "version": "1.0.0",
+  "path": "skills/cpu-usage-monitor/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Find peak and longest consecutive run over a CPU threshold in evenly spaced normalized percentages.",
+  "inputs": [
+    "cpu-window"
+  ],
+  "outputs": [
+    "cpu-stats"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

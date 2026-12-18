@@ -1,0 +1,9 @@
+{
+  "id": "battery-consumption-monitor",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "battery-trace",
+  "output": "battery-drain",
+  "capabilities": []
+}

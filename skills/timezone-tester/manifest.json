@@ -1,0 +1,22 @@
+{
+  "id": "timezone-tester",
+  "version": "1.0.0",
+  "path": "skills/timezone-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare explicit UTC instants to expected local wall times using the installed time zone database.",
+  "inputs": [
+    "zone-cases"
+  ],
+  "outputs": [
+    "zone-verdicts"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

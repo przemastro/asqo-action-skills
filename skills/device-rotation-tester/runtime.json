@@ -1,0 +1,9 @@
+{
+  "id": "device-rotation-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "rotation-snapshots",
+  "output": "rotation-state",
+  "capabilities": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "device-compatibility-tester",
+  "version": "1.0.0",
+  "path": "skills/device-compatibility-tester/SKILL.md",
+  "domain": "mobile",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check exported device matrix results for missing or divergent outcomes per test ID.",
+  "inputs": [
+    "platform-results"
+  ],
+  "outputs": [
+    "platform-diff"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

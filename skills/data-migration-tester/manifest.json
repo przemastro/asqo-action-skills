@@ -1,0 +1,22 @@
+{
+  "id": "data-migration-tester",
+  "version": "1.0.0",
+  "path": "skills/data-migration-tester/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Apply a supplied one-to-one column rename map and compare scalar values on stable string IDs in offline exports.",
+  "inputs": [
+    "migration-snapshots"
+  ],
+  "outputs": [
+    "migration-results"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

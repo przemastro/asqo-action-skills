@@ -1,0 +1,22 @@
+{
+  "id": "browser-console-monitor",
+  "version": "1.0.0",
+  "path": "skills/browser-console-monitor/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Report console error and warning locations from captured logs without returning messages.",
+  "inputs": [
+    "console-events"
+  ],
+  "outputs": [
+    "console-locations"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

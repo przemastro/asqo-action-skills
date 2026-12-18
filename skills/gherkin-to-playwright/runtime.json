@@ -1,0 +1,9 @@
+{
+  "id": "gherkin-to-playwright",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "approved-ui-scenario",
+  "output": "playwright-draft",
+  "capabilities": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "memory-leak-monitor",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "memory-series",
+  "output": "growth-signal",
+  "capabilities": []
+}

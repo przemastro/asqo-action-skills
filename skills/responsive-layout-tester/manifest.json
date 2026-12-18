@@ -1,0 +1,22 @@
+{
+  "id": "responsive-layout-tester",
+  "version": "1.0.0",
+  "path": "skills/responsive-layout-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare viewport width with measured document width and required visible IDs for each recorded breakpoint.",
+  "inputs": [
+    "viewport-results"
+  ],
+  "outputs": [
+    "responsive-summary"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

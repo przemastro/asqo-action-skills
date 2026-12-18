@@ -1,0 +1,9 @@
+{
+  "id": "browser-console-monitor",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "console-events",
+  "output": "console-locations",
+  "capabilities": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "broken-link-checker",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "link-observations",
+  "output": "link-summary",
+  "capabilities": []
+}

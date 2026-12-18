@@ -1,0 +1,9 @@
+{
+  "id": "gherkin-to-cypress",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "approved-ui-scenario",
+  "output": "cypress-draft",
+  "capabilities": []
+}

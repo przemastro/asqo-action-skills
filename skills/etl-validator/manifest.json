@@ -1,0 +1,22 @@
+{
+  "id": "etl-validator",
+  "version": "1.0.0",
+  "path": "skills/etl-validator/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify supplied ETL exports by record ID and explicit trim, uppercase, lowercase or identity transformations on text columns.",
+  "inputs": [
+    "export-pair"
+  ],
+  "outputs": [
+    "etl-differences"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

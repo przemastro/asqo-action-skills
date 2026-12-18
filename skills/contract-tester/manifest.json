@@ -1,0 +1,22 @@
+{
+  "id": "contract-tester",
+  "version": "1.0.0",
+  "path": "skills/contract-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check recorded HTTP statuses and exact expected scalar fields. No requests are issued.",
+  "inputs": [
+    "recorded-exchanges"
+  ],
+  "outputs": [
+    "contract-results"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

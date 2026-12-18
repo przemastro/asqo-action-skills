@@ -1,0 +1,22 @@
+{
+  "id": "cross-browser-tester",
+  "version": "1.0.0",
+  "path": "skills/cross-browser-tester/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check recorded browser matrix for inconsistent outcomes and common failures.",
+  "inputs": [
+    "browser-results"
+  ],
+  "outputs": [
+    "browser-diff"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

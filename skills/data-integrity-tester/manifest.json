@@ -1,0 +1,22 @@
+{
+  "id": "data-integrity-tester",
+  "version": "1.0.0",
+  "path": "skills/data-integrity-tester/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check foreign key membership in supplied exported rows. No live database access.",
+  "inputs": [
+    "relation-snapshot"
+  ],
+  "outputs": [
+    "integrity-results"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

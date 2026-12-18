@@ -1,0 +1,22 @@
+{
+  "id": "recovery-tester",
+  "version": "1.0.0",
+  "path": "skills/recovery-tester/SKILL.md",
+  "domain": "performance",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Measure outage-to-ready intervals and identify unresolved outages from timestamped status changes.",
+  "inputs": [
+    "recovery-events"
+  ],
+  "outputs": [
+    "recovery-times"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

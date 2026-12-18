@@ -1,0 +1,22 @@
+{
+  "id": "synthetic-data-generator",
+  "version": "1.0.0",
+  "path": "skills/synthetic-data-generator/SKILL.md",
+  "domain": "database",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Generate deterministic fictional records in memory using a reserved invalid email domain. No inserts.",
+  "inputs": [
+    "synthetic-request"
+  ],
+  "outputs": [
+    "generated-rows"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

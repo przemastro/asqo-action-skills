@@ -1,0 +1,22 @@
+{
+  "id": "screen-reader-tester",
+  "version": "1.0.0",
+  "path": "skills/screen-reader-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check captured accessible roles and names against supplied expectations. Requires separate real reader verification.",
+  "inputs": [
+    "accessibility-snapshot"
+  ],
+  "outputs": [
+    "name-role-issues"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

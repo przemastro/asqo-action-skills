@@ -1,0 +1,22 @@
+{
+  "id": "unicode-tester",
+  "version": "1.0.0",
+  "path": "skills/unicode-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Compare exact and NFC-normalized text, code point lengths and replacement characters.",
+  "inputs": [
+    "string-pairs"
+  ],
+  "outputs": [
+    "unicode-diff"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "data-integrity-tester",
+  "version": "1.0.0",
+  "runtime": "isolated-js-v1",
+  "entry": "run.js",
+  "input": "relation-snapshot",
+  "output": "integrity-results",
+  "capabilities": []
+}

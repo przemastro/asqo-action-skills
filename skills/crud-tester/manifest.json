@@ -1,0 +1,22 @@
+{
+  "id": "crud-tester",
+  "version": "1.0.0",
+  "path": "skills/crud-tester/SKILL.md",
+  "domain": "api",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Check recorded create/read/update/delete sequences for consistent entity versions and deleted reads.",
+  "inputs": [
+    "crud-trace"
+  ],
+  "outputs": [
+    "crud-findings"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

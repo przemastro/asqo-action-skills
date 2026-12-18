@@ -1,0 +1,22 @@
+{
+  "id": "locale-tester",
+  "version": "1.0.0",
+  "path": "skills/locale-tester/SKILL.md",
+  "domain": "accessibility",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Verify formatted numeric examples against the local Intl runtime. Comparison preserves nonbreaking spaces.",
+  "inputs": [
+    "locale-expectations"
+  ],
+  "outputs": [
+    "format-differences"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

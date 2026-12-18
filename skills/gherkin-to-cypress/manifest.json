@@ -1,0 +1,22 @@
+{
+  "id": "gherkin-to-cypress",
+  "version": "1.0.0",
+  "path": "skills/gherkin-to-cypress/SKILL.md",
+  "domain": "automation",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Generate Cypress commands for a single approved visible, click, visible example using exact test IDs on a prepared page.",
+  "inputs": [
+    "approved-ui-scenario"
+  ],
+  "outputs": [
+    "cypress-draft"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

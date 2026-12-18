@@ -1,0 +1,22 @@
+{
+  "id": "page-object-generator",
+  "version": "1.0.0",
+  "path": "skills/page-object-generator/SKILL.md",
+  "domain": "automation",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Generate Playwright page object factory source from reviewed unique test IDs. No file writes.",
+  "inputs": [
+    "ui-controls"
+  ],
+  "outputs": [
+    "playwright-page"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}

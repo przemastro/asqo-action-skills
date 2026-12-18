@@ -1,0 +1,22 @@
+{
+  "id": "broken-link-checker",
+  "version": "1.0.0",
+  "path": "skills/broken-link-checker/SKILL.md",
+  "domain": "browser",
+  "kind": "action",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Classify recorded link status codes. Distinguish broken, redirected, restricted and transient responses.",
+  "inputs": [
+    "link-observations"
+  ],
+  "outputs": [
+    "link-summary"
+  ],
+  "capabilities": [
+    "isolated_js"
+  ],
+  "side_effects": [
+    "read"
+  ]
+}
