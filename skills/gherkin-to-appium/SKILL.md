@@ -1,4 +1,5 @@
 ---
+version: 0.1.0
 name: gherkin-to-appium
 description: Convert approved, atomic Gherkin scenarios into maintainable Appium automation with traceable assertions and stable locators. Use when implementing mobile test automation from a reviewed scenario set.
 ---
@@ -38,3 +39,38 @@ description: Convert approved, atomic Gherkin scenarios into maintainable Appium
 ## Stop conditions
 
 Stop if no project conventions or target platform can be established, the scenario is not approved, or the required action would affect production data.
+
+## Pilot lokalny 0.1.0
+
+Szkic testu WebdriverIO i Appium dla zatwierdzonego scenariusza Android lub iOS. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+
+```json
+{
+  "approved": true,
+  "environment": "QA",
+  "platform": "Android",
+  "framework": "WebdriverIO",
+  "id": "QA-1",
+  "steps": [
+    {
+      "line": "Given Login",
+      "op": "visible",
+      "accessibilityId": "login"
+    },
+    {
+      "line": "When Continue",
+      "op": "click",
+      "accessibilityId": "continue"
+    },
+    {
+      "line": "Then Home",
+      "op": "visible",
+      "accessibilityId": "home"
+    }
+  ]
+}
+```
+
+Test z katalogu skilla — `node --test skill.test.mjs`.
+
+Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs gherkin-to-appium`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs gherkin-to-appium dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.

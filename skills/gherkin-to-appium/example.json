@@ -1,0 +1,24 @@
+{
+  "approved": true,
+  "environment": "QA",
+  "platform": "Android",
+  "framework": "WebdriverIO",
+  "id": "QA-1",
+  "steps": [
+    {
+      "line": "Given Login",
+      "op": "visible",
+      "accessibilityId": "login"
+    },
+    {
+      "line": "When Continue",
+      "op": "click",
+      "accessibilityId": "continue"
+    },
+    {
+      "line": "Then Home",
+      "op": "visible",
+      "accessibilityId": "home"
+    }
+  ]
+}
