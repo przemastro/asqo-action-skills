@@ -45,7 +45,11 @@ test('Appium instructions retain review and stop conditions',()=>{
   assert.match(doc('appium-self-heal'),/do not mask an assertion failure/i);
   assert.match(doc('gherkin-to-appium'),/scenario is not approved/i);
   assert.match(doc('gherkin-to-appium'),/production data/i);
-  for(const id of ['gherkin-to-appium','appium-self-heal']) assert(!source.runtime.has(id));
+  assert(!source.runtime.has('appium-self-heal'));
+  const pilot=source.runtime.get('gherkin-to-appium');
+  assert.equal(pilot.input,'asqo-json');
+  assert.equal(pilot.output,'text');
+  assert.deepEqual(pilot.capabilities,[]);
 });
 
 test('plain YAML descriptions cannot introduce nested keys',()=>{

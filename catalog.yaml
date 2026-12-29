@@ -18,13 +18,13 @@ skills:
     path: skills/gherkin-to-appium/SKILL.md
     domain: automation
     kind: action
-    maturity: DRAFT
-    mode: instruction
-    description: Convert approved Gherkin scenarios into maintainable Appium automation.
-    inputs: [approved_gherkin, appium_project, locator_evidence]
-    outputs: [test_implementation, scenario_mapping, assumptions]
-    capabilities: [code_authoring, repository_read]
-    side_effects: [read, file_write]
+    maturity: VALIDATED
+    mode: isolated-js-v1
+    description: Generate an Appium test draft from an approved atomic QA scenario.
+    inputs: [asqo-json]
+    outputs: [text]
+    capabilities: [isolated_js]
+    side_effects: [read]
   - id: appium-self-heal
     version: 0.1.0
     path: skills/appium-self-heal/SKILL.md

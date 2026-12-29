@@ -4,25 +4,19 @@
   "path": "skills/gherkin-to-appium/SKILL.md",
   "domain": "automation",
   "kind": "action",
-  "maturity": "DRAFT",
-  "mode": "instruction",
-  "description": "Convert approved Gherkin scenarios into maintainable Appium automation.",
+  "maturity": "VALIDATED",
+  "mode": "isolated-js-v1",
+  "description": "Generate an Appium test draft from an approved atomic QA scenario.",
   "inputs": [
-    "approved_gherkin",
-    "appium_project",
-    "locator_evidence"
+    "asqo-json"
   ],
   "outputs": [
-    "test_implementation",
-    "scenario_mapping",
-    "assumptions"
+    "text"
   ],
   "capabilities": [
-    "code_authoring",
-    "repository_read"
+    "isolated_js"
   ],
   "side_effects": [
-    "read",
-    "file_write"
+    "read"
   ]
 }

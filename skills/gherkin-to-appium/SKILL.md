@@ -1,6 +1,6 @@
 ---
-version: 0.1.0
 name: gherkin-to-appium
+version: 0.1.0
 description: Convert approved, atomic Gherkin scenarios into maintainable Appium automation with traceable assertions and stable locators. Use when implementing mobile test automation from a reviewed scenario set.
 ---
 
@@ -30,19 +30,17 @@ description: Convert approved, atomic Gherkin scenarios into maintainable Appium
 - Locator evidence and unresolved assumptions.
 - Suggested verification command and expected artifacts.
 
-## Requirements
+## Requirements for manual implementation
 
-- Capabilities: code authoring; repository read; optional Appium project conventions.
-- Side effects: file_write in the approved workspace.
-- Approval: required before external_write or protected-branch changes.
+Use the approved workspace and Appium project conventions. Obtain approval before writing externally or changing a protected branch. The local pilot returns a draft for review and has no access to the project or a device.
 
 ## Stop conditions
 
 Stop if no project conventions or target platform can be established, the scenario is not approved, or the required action would affect production data.
 
-## Pilot lokalny 0.1.0
+## Local pilot 0.1.0
 
-Szkic testu WebdriverIO i Appium dla zatwierdzonego scenariusza Android lub iOS. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+The pilot accepts an approved three-step QA scenario for Android or iOS. It generates a WebdriverIO test using accessibility IDs. Review the draft before use. The pilot accepts a JSON object and returns text for review. Use synthetic data only. It makes no network requests, writes no files and has no device access.
 
 ```json
 {
@@ -71,6 +69,4 @@ Szkic testu WebdriverIO i Appium dla zatwierdzonego scenariusza Android lub iOS.
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs gherkin-to-appium`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs gherkin-to-appium dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` in this skill directory. To try the example from the repository root, run `node pilot.mjs gherkin-to-appium`. To test a different synthetic fixture, use `node pilot.mjs gherkin-to-appium example-input.json`. Run only reviewed code.
